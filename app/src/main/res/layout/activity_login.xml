@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:id="@+id/loginRootLayout"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="@drawable/bg_animated_gradient"
+android:gravity="center"
+android:orientation="vertical"
+android:padding="24dp">
+
+<!-- Top Floating Logo -->
+<ImageView
+    android:id="@+id/ivLoginLogo"
+    android:layout_width="84dp"
+    android:layout_height="84dp"
+    android:layout_marginBottom="16dp"
+    android:src="@drawable/ic_launcher_foreground" />
+
+<!-- Animated White Pro Card -->
+<LinearLayout
+    android:id="@+id/loginCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_pro_card"
+    android:elevation="12dp"
+    android:orientation="vertical"
+    android:padding="26dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="LinguaQuest Pro"
+        android:textColor="#0F172A"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="22dp"
+        android:text="Master vocabulary with AI &amp; Urdu Coach"
+        android:textColor="#475569"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_input_box"
+        android:hint="Enter Email Address"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="16dp"
+        android:textColor="#0F172A"
+        android:textColorHint="#64748B" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_input_box"
+        android:hint="Enter Password"
+        android:inputType="textPassword"
+        android:paddingHorizontal="16dp"
+        android:textColor="#0F172A"
+        android:textColorHint="#64748B" />
+
+    <TextView
+        android:id="@+id/tvForgotPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:paddingVertical="10dp"
+        android:text="Forgot Password?"
+        android:textColor="#2563EB"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#1E3A8A"
+        android:text="Start Learning"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <com.google.android.gms.common.SignInButton
+        android:id="@+id/btnGoogleSignIn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp" />
+</LinearLayout>
+</LinearLayout>

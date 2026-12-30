@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+android:width="108dp"
+android:height="108dp"
+android:viewportWidth="108"
+android:viewportHeight="108">
+
+<!-- Open Book Left Page -->
+<path
+    android:fillColor="#FFFFFF"
+    android:pathData="M54,44 C46,40 36,39 28,41 L28,71 C36,69 46,70 54,74 Z" />
+
+<!-- Open Book Right Page -->
+<path
+    android:fillColor="#E2E8F0"
+    android:pathData="M54,44 C62,40 72,39 80,41 L80,71 C72,69 62,70 54,74 Z" />
+
+<!-- Emerald AI Sparkle / Star above book -->
+<path
+    android:fillColor="#10B981"
+    android:pathData="M54,22 L57,30 L65,33 L57,36 L54,44 L51,36 L43,33 L51,30 Z" />
+</vector>
